@@ -288,8 +288,7 @@ GEM
     uglifier (4.2.1)
       execjs (>= 0.3.0, < 3)
     unicode-display_width (1.8.0)
-    uri (1.0.2)
-    wdm (0.2.0)
+    uri (1.0.3)
     webrick (1.9.1)
 
 PLATFORMS
@@ -306,7 +305,6 @@ DEPENDENCIES
   jekyll-redirect-from
   jekyll-seo-tag
   jekyll-sitemap
-  wdm (>= 0.2.0)
   webrick
 
 BUNDLED WITH
